@@ -67,6 +67,7 @@ ServerAlias mylocalsite1.com
 ```
 ###Notice:
 __Enable AllowOverwrite__
+Add fallowing tag after server alias in virtualhost tag
 ```code
 <Directory /var/www/mylocalsite1.com>
 	Options FollowSymLinks
