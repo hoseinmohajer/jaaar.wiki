@@ -57,7 +57,7 @@ From the terminal:
 ```code
 sudo nano /etc/apache2/sites-available/mylocalsite1.conf
 ```
-In this new file, type the following code, remembering to replace all references to mylocalsite1.com with your own site name that you’re using. [Make sure to remove all spaces just after the <  tag and just before the >  tag. These are there to prevent wordpress from trying to process the tags :( ]
+In this new file, type the following code, remembering to replace all references to mylocalsite1.com with your own site name that you’re using. **Make sure to remove all spaces just after the <  tag and just before the >  tag. These are there to prevent wordpress from trying to process the tags**
 ```code
 < VirtualHost *:80 >
 DocumentRoot /var/www/mylocalsite1.com
