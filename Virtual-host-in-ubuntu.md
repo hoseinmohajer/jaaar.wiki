@@ -65,6 +65,14 @@ ServerName www.mylocalsite1.com
 ServerAlias mylocalsite1.com
 < /VirtualHost >
 ```
+###Notice:
+__Enable AllowOverwrite__
+```code
+<Directory /var/www/mylocalsite1.com>
+	Options FollowSymLinks
+	AllowOverride All
+</Directory>
+```
 This is the minimal set of directives that I use.  We open the virtual host tag and tell apache to listen to port 80.  The DocumentRoot directive tells apache where our site files are stored.  ServerName is the server name of our site, the url that we will use to navigate to the site. ServerAlias is any other name or url that we may use to access the site, the most common being excluding the www. So basically we’re saying mylocalsite1.com is equivalent to www.mylocalsite1.com. You can add other aliases as you see fit, but this one is the most common.   There are other directives that you can add to this file, such as error log information, admin email etc.  See more information at the link at the end of this post.
 
 Go ahead and create one of these files for each site.
