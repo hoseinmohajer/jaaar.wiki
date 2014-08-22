@@ -84,7 +84,7 @@ The next step is to enable these sites.
 
 Now that we have created the files, we need to enable these sites in Apache using the a2ensite command. In the terminal, type:
 ```code
-sudo a2ensite mylocalsite1.com
+sudo a2ensite mylocalsite1.conf
 ```
 Again remember to change the reference to mylocalsite.com to your own site :)
 
