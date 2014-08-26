@@ -112,3 +112,9 @@ sudo a2dissite mylocalsite1.com
 - And finally restart the apache server
 
 Hope someone will find this guide useful. If I have made any mistakes or missed anything, or you have other suggestions or questions, feel free to leave me a comment below, or just a note to say hey :)
+
+##Notice
+you can use the following code for generate hashed password for your username
+```code
+htpasswd -c .htpasswd john
+```
