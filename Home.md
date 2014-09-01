@@ -7,3 +7,5 @@ Welcome to the jaaar wiki!
 [How To Use the .htaccess File] (How To Use the .htaccess File)
 
 [Create Admin Dashboard with cakephp] (Create Admin Dashboard with cakephp)
+
+[Set Theme for cakephp] (Set Theme for cakephp)
