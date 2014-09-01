@@ -5,3 +5,5 @@ Welcome to the jaaar wiki!
 [Virtual host in ubuntu] (Virtual host in ubuntu)
 
 [How To Use the .htaccess File] (How To Use the .htaccess File)
+
+[Create Admin Dashboard with cakephp] (Create Admin Dashboard with cakephp)
